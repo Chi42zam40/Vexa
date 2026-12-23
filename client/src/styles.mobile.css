@@ -1,0 +1,186 @@
+@media (min-width: 1700px) {
+  .page-content { padding-top: 45px; }
+  .page-intro { margin-bottom: 35px; }
+  .creation-workspace { grid-template-columns: minmax(350px, .8fr) minmax(0, 1.2fr); }
+  .form-content { padding: 25px 27px; }
+}
+
+@media (max-width: 1200px) and (min-width: 961px) {
+  .sidebar { width: 203px; padding-left: 14px; padding-right: 14px; }
+  .app-main { margin-left: 203px; }
+  .topbar { padding: 0 25px; }
+  .page-content { padding: 29px 25px 0; }
+  .app-footer { padding-left: 25px; padding-right: 25px; }
+  .creation-workspace { grid-template-columns: minmax(305px, 1fr) minmax(0, 1.13fr); gap: 17px; }
+  .form-content { padding-left: 19px; padding-right: 19px; }
+  .card-heading { padding-left: 19px; padding-right: 19px; }
+  .preview-caption { padding-left: 20px; padding-right: 20px; }
+  .preview-art { aspect-ratio: .88; }
+  .preview-caption p { max-width: 240px; }
+  .byok-card { padding-left: 13px; padding-right: 13px; }
+  .byok-card p { font-size: 9px; }
+  .local-workspace { gap: 7px; padding-left: 1px; padding-right: 1px; }
+  .local-workspace strong { font-size: 9px; }
+  .workspace-avatar { width: 30px; height: 30px; }
+  .intro-help { display: none; }
+  .settings-grid { grid-template-columns: minmax(0, 1.2fr) minmax(260px, .85fr); gap: 18px; }
+  .settings-form { padding: 20px; }
+  .byok-explainer { padding: 23px; }
+}
+
+@media (max-width: 960px) {
+  .sidebar { display: none; }
+  .app-main { margin-left: 0; min-height: calc(100dvh - 75px); padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
+  .topbar { height: 69px; padding: 0 27px; }
+  .desktop-breadcrumb { display: none; }
+  .mobile-brand { display: block; }
+  .brand-compact { font-size: 29px; margin-left: 0; gap: 8px; }
+  .brand-compact .brand-mark { width: 31px; height: 31px; border-radius: 9px; }
+  .brand-compact .brand-mark svg { width: 26px; height: 26px; }
+  .page-content { padding: 30px 27px 0; }
+  .page-intro h1 { font-size: 36px; }
+  .creation-workspace { grid-template-columns: minmax(305px, .9fr) minmax(0, 1.1fr); gap: 19px; }
+  .form-content { padding: 21px 20px 19px; }
+  .card-heading { padding-left: 20px; padding-right: 20px; }
+  .preview-art { aspect-ratio: .9; }
+  .preview-caption { padding-left: 20px; padding-right: 20px; }
+  .preview-caption h3 { font-size: 21px; }
+  .app-footer { padding: 24px 27px; }
+  .mobile-nav { position: fixed; display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; inset: auto 0 0; z-index: 40; padding: 9px 19px calc(9px + env(safe-area-inset-bottom, 0px)); min-height: 75px; background: #ffffffed; border-top: 1px solid #e1e7d7; backdrop-filter: blur(18px); }
+  .mobile-nav > a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; border-radius: 9px; min-height: 55px; padding: 6px 3px; font-size: 10px; color: #657257; }
+  .mobile-nav > a[aria-current='page'] { background: #eff6e4; color: #59723f; font-weight: 600; }
+  .mobile-nav > a:hover { background: #f7faf1; }
+  .toast { bottom: calc(93px + env(safe-area-inset-bottom, 0px)); }
+  .settings-grid { grid-template-columns: minmax(0, 1.2fr) minmax(270px, .8fr); gap: 20px; }
+  .settings-form { padding: 22px; }
+  .byok-explainer { padding: 25px; }
+}
+
+@media (max-width: 740px) {
+  .page-content { padding: 25px 20px 0; }
+  .page-intro { margin: 2px 0 24px; }
+  .page-intro h1 { font-size: 33px; letter-spacing: -1.2px; }
+  .eyebrow { font-size: 8px; }
+  .page-description { font-size: 12px; max-width: 370px; line-height: 1.8; }
+  .intro-help { display: none; }
+  .creation-workspace { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .generation-form .card-heading { padding: 21px 22px; }
+  .card-heading h2 { font-size: 17px; }
+  .card-heading p { font-size: 11px; }
+  .form-content { padding: 23px 22px 20px; }
+  .field-label, .field-group > label, .field-label-row > label, legend { font-size: 12px; }
+  .field-hint { font-size: 10px; }
+  .model-select-wrap select { font-size: 12px; height: 51px; }
+  .model-description { font-size: 10px; }
+  .prompt-group { margin-top: 23px; }
+  .prompt-ideas { font-size: 10px; min-height: 24px; }
+  .generation-form select, .generation-form textarea, .advanced-content input, .settings-form input:not([type='radio']) { font-size: 16px; }
+  .textarea-wrap textarea { height: 152px; min-height: 152px; }
+  .textarea-footer { font-size: 9px; padding-bottom: 12px; }
+  .aspect-fieldset { margin-top: 24px; }
+  .aspect-option { padding-top: 14px; padding-bottom: 12px; }
+  .aspect-value { font-size: 12px; }
+  .aspect-name { font-size: 9px; }
+  .form-two-columns { margin-top: 22px; gap: 17px; }
+  .field-select-wrap select { height: 44px; }
+  .field-select-wrap > svg { top: 15px; }
+  .stepper { height: 44px; }
+  .stepper button { height: 42px; width: 42px; }
+  .stepper output { font-size: 13px; }
+  .advanced-settings { margin-top: 23px; }
+  .advanced-settings summary { min-height: 52px; font-size: 11px; padding: 17px 0; }
+  .generate-button { height: 49px; font-size: 12px; }
+  .preview-disclaimer { font-size: 9px; margin-top: 13px; }
+  .preview-heading { padding: 20px; }
+  .preview-heading h2 { font-size: 13px; }
+  .sample-badge { font-size: 9px; }
+  .preview-art { aspect-ratio: 1.08; margin: 0 15px; }
+  .preview-caption { padding: 23px 22px 15px; }
+  .preview-caption h3 { font-size: 24px; }
+  .preview-caption p { font-size: 11px; max-width: 340px; }
+  .caption-eyebrow { font-size: 7.5px; }
+  .use-prompt-button { font-size: 10px; min-height: 41px; padding: 10px 12px; margin-top: 19px; }
+  .sample-footnote { font-size: 8px; padding: 0 22px 21px; }
+  .direct-billing-note { flex-wrap: wrap; gap: 12px; padding: 19px; margin-top: 20px; }
+  .direct-billing-note > div { flex: 1; min-width: 160px; }
+  .direct-billing-note strong { font-size: 12px; line-height: 1.7; }
+  .direct-billing-note p { font-size: 10px; line-height: 1.8; }
+  .direct-billing-note a { width: 100%; margin: 0 0 0 50px; font-size: 10px; }
+  .app-footer { padding: 22px 20px 25px; align-items: start; flex-direction: column; gap: 8px; font-size: 9px; }
+  .settings-grid { grid-template-columns: minmax(0, 1fr); }
+  .settings-form { padding: 22px; }
+  .provider-option { padding: 16px 13px; }
+  .provider-option-text strong { font-size: 12px; }
+  .provider-option-text > span { font-size: 10px; }
+  .provider-fieldset legend { margin-bottom: 13px; }
+  .api-key-input { height: 49px; }
+  .api-key-input input { min-height: 46px; }
+  .key-privacy-note { font-size: 9px; }
+  .settings-save-row .button { min-height: 44px; font-size: 11px; }
+  .scaffold-notice { padding: 15px; }
+  .scaffold-notice strong { font-size: 11px; }
+  .scaffold-notice p { font-size: 10px; }
+  .settings-aside { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 15px; }
+  .byok-explainer { padding: 22px; }
+  .byok-explainer h2 { font-size: 20px; }
+  .privacy-card { margin-top: 0; align-self: start; padding: 21px; }
+  .privacy-card h3 { font-size: 11px; }
+  .privacy-card li { align-items: start; line-height: 1.7; }
+  .gallery-toolbar { padding: 14px; }
+  .gallery-filters { gap: 3px; width: 100%; }
+  .gallery-filters button { flex: 1; justify-content: center; gap: 5px; min-height: 40px; padding: 8px; font-size: 10px; }
+  .gallery-total { display: none; }
+  .gallery-empty { padding: 52px 22px 40px; min-height: 510px; }
+  .gallery-empty h2 { font-size: 23px; }
+  .gallery-empty > p { font-size: 11px; }
+  .empty-eyebrow { font-size: 6.5px; letter-spacing: 1px; }
+  .desktop-break { display: none; }
+  .gallery-empty .button { min-height: 45px; }
+  .topbar { padding: 0 20px; }
+  .topbar-actions { gap: 11px; }
+  .key-status { font-size: 9px; min-height: 36px; padding: 8px 9px; }
+  .key-arrow { display: none; }
+  .topbar-divider { display: none; }
+  .icon-button { height: 36px; width: 36px; }
+  .help-button { width: 28px; }
+  .expand-button { width: 35px; height: 35px; }
+  .dialog { padding: 22px; }
+  .dialog-heading { gap: 10px; }
+  .dialog-heading h2 { font-size: 20px; }
+  .image-dialog { padding: 14px; }
+  .toast { right: 16px; padding: 15px 10px 15px 15px; }
+  .toast p { font-size: 11px; }
+}
+
+@media (max-width: 480px) {
+  .settings-aside { grid-template-columns: minmax(0, 1fr); }
+  .privacy-card { padding: 23px; }
+  .byok-explainer { padding: 26px; }
+  .byok-explainer h2 { font-size: 24px; }
+  .byok-explainer > p:not(.eyebrow) { font-size: 11px; }
+  .byok-explainer li strong { font-size: 12px; }
+  .byok-explainer li p { font-size: 11px; }
+  .byok-explainer ol { gap: 25px; }
+  .privacy-card li { font-size: 11px; }
+}
+
+@media (max-width: 380px) {
+  .page-content { padding-left: 14px; padding-right: 14px; }
+  .topbar { padding-left: 15px; padding-right: 15px; }
+  .page-intro h1 { font-size: 30px; }
+  .page-description { font-size: 11px; }
+  .form-content { padding-left: 17px; padding-right: 17px; }
+  .card-heading { padding-left: 17px; padding-right: 17px; }
+  .textarea-footer > span:first-child { display: none; }
+  .textarea-footer { justify-content: flex-end; }
+  .preview-caption h3 { font-size: 21px; }
+  .preview-caption { padding-left: 19px; padding-right: 19px; }
+  .preview-art { margin-left: 12px; margin-right: 12px; }
+  .session-key-badge { font-size: 7px; }
+  .settings-form { padding-left: 17px; padding-right: 17px; }
+  .settings-save-row { align-items: stretch; flex-direction: column; }
+  .gallery-filters button { font-size: 9px; padding-left: 6px; padding-right: 6px; }
+  .filter-count { display: none; }
+  .mobile-nav { padding-left: 12px; padding-right: 12px; }
+  .key-status { gap: 6px; font-size: 8px; }
+}
